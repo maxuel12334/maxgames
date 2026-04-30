@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>MaxGames</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      margin: 10px;
+      width: 200px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .card img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+    }
+    .card a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .card a:hover {
+      background: #eee;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 MaxGames</h1>
+    <p>Jogos offline e links para jogos online</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="img/puzzle.png" alt="Puzzle">
+      <a href="jogo1.html">Puzzle Offline</a>
+    </div>
+    <div class="card">
+      <img src="img/racing.png" alt="Racing">
